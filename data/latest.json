@@ -1,14 +1,97 @@
 {
- "time": 1798029222.8255455,
+ "time": 1798031258.6589856,
  "coins": [
   {
    "symbol": "BTC",
    "pair": "BTC-USDC",
-   "bid": 47264.94,
-   "ask": 47264.95,
+   "bid": 47255.75,
+   "ask": 47255.76,
    "setups": [
     {
-     "runup_pct": 0.47433465222712634,
+     "runup_pct": 0.031031873379783192,
+     "strategy": "A: 15m Confirmation",
+     "conditions": {
+      "close_above_ema20": false,
+      "rsi_48_76": true,
+      "rel_vol_1.15": false,
+      "breaks_13_candle_high": false
+     },
+     "met": 1,
+     "total": 4,
+     "confirmed": false,
+     "rsi": 49.315723479581145,
+     "rel_volume": 0.8653283330524667,
+     "candle_t": 1798029900,
+     "close": 47191.94,
+     "swing_low": 47046.09,
+     "plan": {
+      "status": "WAIT",
+      "met": "1/4",
+      "reasons": [
+       "Not confirmed. Unmet: close_above_ema20, rel_vol_1.15, breaks_13_candle_high"
+      ]
+     }
+    },
+    {
+     "runup_pct": 0.131085935903541,
+     "strategy": "B: 5m Momentum Breakout",
+     "conditions": {
+      "breaks_12_candle_high": false,
+      "rel_vol_1.25": false,
+      "rsi_50_78": true,
+      "15m_trend_up": false
+     },
+     "met": 1,
+     "total": 4,
+     "confirmed": false,
+     "rsi": 50.59497798769446,
+     "rel_volume": 0.5501342066710267,
+     "candle_t": 1798030800,
+     "close": 47237.0,
+     "swing_low": 47183.07,
+     "plan": {
+      "status": "WAIT",
+      "met": "1/4",
+      "reasons": [
+       "Not confirmed. Unmet: breaks_12_candle_high, rel_vol_1.25, 15m_trend_up"
+      ]
+     }
+    },
+    {
+     "runup_pct": 0.131085935903541,
+     "strategy": "C: 5m Pullback Recovery",
+     "conditions": {
+      "15m_above_ema20": false,
+      "5m_ema9_above_ema20": true,
+      "reclaims_ema9": false,
+      "rsi_48_74_vol_1.0": false
+     },
+     "met": 1,
+     "total": 4,
+     "confirmed": false,
+     "rsi": 50.59497798769446,
+     "rel_volume": 0.5501342066710267,
+     "candle_t": 1798030800,
+     "close": 47237.0,
+     "swing_low": 47183.07,
+     "plan": {
+      "status": "WAIT",
+      "met": "1/4",
+      "reasons": [
+       "Not confirmed. Unmet: 15m_above_ema20, reclaims_ema9, rsi_48_74_vol_1.0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "symbol": "ETH",
+   "pair": "ETH-USDC",
+   "bid": 1522.54,
+   "ask": 1522.66,
+   "setups": [
+    {
+     "runup_pct": 0.15282562727674254,
      "strategy": "A: 15m Confirmation",
      "conditions": {
       "close_above_ema20": true,
@@ -19,11 +102,11 @@
      "met": 2,
      "total": 4,
      "confirmed": false,
-     "rsi": 56.69730984993323,
-     "rel_volume": 0.9081661573537082,
-     "candle_t": 1798028100,
-     "close": 47320.95,
-     "swing_low": 46964.15,
+     "rsi": 51.20461277001009,
+     "rel_volume": 0.5145080978722569,
+     "candle_t": 1798029900,
+     "close": 1520.39,
+     "swing_low": 1512.04,
      "plan": {
       "status": "WATCH",
       "met": "2/4",
@@ -33,7 +116,7 @@
      }
     },
     {
-     "runup_pct": 0.47433465222712634,
+     "runup_pct": 0.17443391258555874,
      "strategy": "B: 5m Momentum Breakout",
      "conditions": {
       "breaks_12_candle_high": false,
@@ -44,11 +127,11 @@
      "met": 2,
      "total": 4,
      "confirmed": false,
-     "rsi": 62.03668646843677,
-     "rel_volume": 0.9738112183887039,
-     "candle_t": 1798028700,
-     "close": 47320.95,
-     "swing_low": 47107.05,
+     "rsi": 56.208267884945585,
+     "rel_volume": 0.630918978925681,
+     "candle_t": 1798030800,
+     "close": 1521.85,
+     "swing_low": 1520.0,
      "plan": {
       "status": "WATCH",
       "met": "2/4",
@@ -58,7 +141,90 @@
      }
     },
     {
-     "runup_pct": 0.47433465222712634,
+     "runup_pct": 0.17443391258555874,
+     "strategy": "C: 5m Pullback Recovery",
+     "conditions": {
+      "15m_above_ema20": true,
+      "5m_ema9_above_ema20": true,
+      "reclaims_ema9": true,
+      "rsi_48_74_vol_1.0": false
+     },
+     "met": 3,
+     "total": 4,
+     "confirmed": false,
+     "rsi": 56.208267884945585,
+     "rel_volume": 0.630918978925681,
+     "candle_t": 1798030800,
+     "close": 1521.85,
+     "swing_low": 1520.0,
+     "plan": {
+      "status": "WATCH",
+      "met": "3/4",
+      "reasons": [
+       "Not confirmed. Unmet: rsi_48_74_vol_1.0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "symbol": "SOL",
+   "pair": "SOL-USDC",
+   "bid": 59.07,
+   "ask": 59.08,
+   "setups": [
+    {
+     "runup_pct": 0.05085607730124231,
+     "strategy": "A: 15m Confirmation",
+     "conditions": {
+      "close_above_ema20": true,
+      "rsi_48_76": true,
+      "rel_vol_1.15": true,
+      "breaks_13_candle_high": false
+     },
+     "met": 3,
+     "total": 4,
+     "confirmed": false,
+     "rsi": 51.7601269015632,
+     "rel_volume": 1.467273293690761,
+     "candle_t": 1798029900,
+     "close": 59.02,
+     "swing_low": 58.7,
+     "plan": {
+      "status": "WATCH",
+      "met": "3/4",
+      "reasons": [
+       "Not confirmed. Unmet: breaks_13_candle_high"
+      ]
+     }
+    },
+    {
+     "runup_pct": 0.0847026935456574,
+     "strategy": "B: 5m Momentum Breakout",
+     "conditions": {
+      "breaks_12_candle_high": false,
+      "rel_vol_1.25": false,
+      "rsi_50_78": true,
+      "15m_trend_up": true
+     },
+     "met": 2,
+     "total": 4,
+     "confirmed": false,
+     "rsi": 50.042497715190294,
+     "rel_volume": 0.8786518878059655,
+     "candle_t": 1798030800,
+     "close": 59.08,
+     "swing_low": 59.01,
+     "plan": {
+      "status": "WATCH",
+      "met": "2/4",
+      "reasons": [
+       "Not confirmed. Unmet: breaks_12_candle_high, rel_vol_1.25"
+      ]
+     }
+    },
+    {
+     "runup_pct": 0.0847026935456574,
      "strategy": "C: 5m Pullback Recovery",
      "conditions": {
       "15m_above_ema20": true,
@@ -69,11 +235,11 @@
      "met": 2,
      "total": 4,
      "confirmed": false,
-     "rsi": 62.03668646843677,
-     "rel_volume": 0.9738112183887039,
-     "candle_t": 1798028700,
-     "close": 47320.95,
-     "swing_low": 47107.05,
+     "rsi": 50.042497715190294,
+     "rel_volume": 0.8786518878059655,
+     "candle_t": 1798030800,
+     "close": 59.08,
+     "swing_low": 59.01,
      "plan": {
       "status": "WATCH",
       "met": "2/4",
@@ -85,302 +251,13 @@
    ]
   },
   {
-   "symbol": "ETH",
-   "pair": "ETH-USDC",
-   "bid": 1522.37,
-   "ask": 1522.38,
-   "setups": [
-    {
-     "runup_pct": 0.6857278756969398,
-     "strategy": "A: 15m Confirmation",
-     "conditions": {
-      "close_above_ema20": true,
-      "rsi_48_76": true,
-      "rel_vol_1.15": false,
-      "breaks_13_candle_high": true
-     },
-     "met": 3,
-     "total": 4,
-     "confirmed": false,
-     "rsi": 57.83213589706727,
-     "rel_volume": 0.73184547916734,
-     "candle_t": 1798028100,
-     "close": 1524.1,
-     "swing_low": 1511.77,
-     "plan": {
-      "status": "WATCH",
-      "met": "3/4",
-      "reasons": [
-       "Not confirmed. Unmet: rel_vol_1.15"
-      ]
-     }
-    },
-    {
-     "runup_pct": 0.6857278756969398,
-     "strategy": "B: 5m Momentum Breakout",
-     "conditions": {
-      "breaks_12_candle_high": true,
-      "rel_vol_1.25": true,
-      "rsi_50_78": true,
-      "15m_trend_up": true
-     },
-     "met": 4,
-     "total": 4,
-     "confirmed": true,
-     "rsi": 68.60843754699965,
-     "rel_volume": 1.6971389116923024,
-     "candle_t": 1798028700,
-     "close": 1524.1,
-     "swing_low": 1514.7,
-     "plan": {
-      "entry": 1522.38,
-      "max_entry": 1535.53075,
-      "stop": 1507.1562000000001,
-      "target": 1560.4395,
-      "spread_pct": 0.0006568683800126958,
-      "risk_pct": 1.0,
-      "gross_rr": 2.5,
-      "net_rr": 0.9444444444444444,
-      "position": 50,
-      "loss_if_stop_net": -0.9,
-      "profit_if_target_net": 0.85,
-      "bid": 1522.37,
-      "ask": 1522.38,
-      "quote_time": 1798029224.985037,
-      "reasons": [
-       "Net reward/risk 0.94 below 1.25 after 0.8% costs",
-       "Likely late: RSI 69 is above 68, so the price may already be stretched"
-      ],
-      "status": "BLOCKED"
-     }
-    },
-    {
-     "runup_pct": 0.6857278756969398,
-     "strategy": "C: 5m Pullback Recovery",
-     "conditions": {
-      "15m_above_ema20": true,
-      "5m_ema9_above_ema20": true,
-      "reclaims_ema9": false,
-      "rsi_48_74_vol_1.0": true
-     },
-     "met": 3,
-     "total": 4,
-     "confirmed": false,
-     "rsi": 68.60843754699965,
-     "rel_volume": 1.6971389116923024,
-     "candle_t": 1798028700,
-     "close": 1524.1,
-     "swing_low": 1514.7,
-     "plan": {
-      "status": "WATCH",
-      "met": "3/4",
-      "reasons": [
-       "Not confirmed. Unmet: reclaims_ema9"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "symbol": "SOL",
-   "pair": "SOL-USDC",
-   "bid": 59.24,
-   "ask": 59.25,
-   "setups": [
-    {
-     "runup_pct": 0.8163265306122547,
-     "strategy": "A: 15m Confirmation",
-     "conditions": {
-      "close_above_ema20": true,
-      "rsi_48_76": true,
-      "rel_vol_1.15": true,
-      "breaks_13_candle_high": true
-     },
-     "met": 4,
-     "total": 4,
-     "confirmed": true,
-     "rsi": 61.15393759049164,
-     "rel_volume": 2.142991985870142,
-     "candle_t": 1798028100,
-     "close": 59.28,
-     "swing_low": 58.7,
-     "plan": {
-      "entry": 59.25,
-      "max_entry": 59.7246,
-      "stop": 58.6575,
-      "target": 60.731249999999996,
-      "spread_pct": 0.016879061524175898,
-      "risk_pct": 1.0,
-      "gross_rr": 2.5,
-      "net_rr": 0.9444444444444444,
-      "position": 50,
-      "loss_if_stop_net": -0.9,
-      "profit_if_target_net": 0.85,
-      "bid": 59.24,
-      "ask": 59.25,
-      "quote_time": 1798029225.841248,
-      "reasons": [
-       "Net reward/risk 0.94 below 1.25 after 0.8% costs"
-      ],
-      "status": "BLOCKED"
-     }
-    },
-    {
-     "runup_pct": 0.8163265306122547,
-     "strategy": "B: 5m Momentum Breakout",
-     "conditions": {
-      "breaks_12_candle_high": true,
-      "rel_vol_1.25": true,
-      "rsi_50_78": true,
-      "15m_trend_up": true
-     },
-     "met": 4,
-     "total": 4,
-     "confirmed": true,
-     "rsi": 63.463584281125556,
-     "rel_volume": 2.6272902476094506,
-     "candle_t": 1798028700,
-     "close": 59.28,
-     "swing_low": 58.96,
-     "plan": {
-      "entry": 59.25,
-      "max_entry": 59.7246,
-      "stop": 58.6575,
-      "target": 60.731249999999996,
-      "spread_pct": 0.016879061524175898,
-      "risk_pct": 1.0,
-      "gross_rr": 2.5,
-      "net_rr": 0.9444444444444444,
-      "position": 50,
-      "loss_if_stop_net": -0.9,
-      "profit_if_target_net": 0.85,
-      "bid": 59.24,
-      "ask": 59.25,
-      "quote_time": 1798029225.841248,
-      "reasons": [
-       "Net reward/risk 0.94 below 1.25 after 0.8% costs"
-      ],
-      "status": "BLOCKED"
-     }
-    },
-    {
-     "runup_pct": 0.8163265306122547,
-     "strategy": "C: 5m Pullback Recovery",
-     "conditions": {
-      "15m_above_ema20": true,
-      "5m_ema9_above_ema20": true,
-      "reclaims_ema9": false,
-      "rsi_48_74_vol_1.0": true
-     },
-     "met": 3,
-     "total": 4,
-     "confirmed": false,
-     "rsi": 63.463584281125556,
-     "rel_volume": 2.6272902476094506,
-     "candle_t": 1798028700,
-     "close": 59.28,
-     "swing_low": 58.96,
-     "plan": {
-      "status": "WATCH",
-      "met": "3/4",
-      "reasons": [
-       "Not confirmed. Unmet: reclaims_ema9"
-      ]
-     }
-    }
-   ]
-  },
-  {
    "symbol": "XRP",
    "pair": "XRP-USDC",
-   "bid": 0.7665,
-   "ask": 0.7666,
+   "bid": 0.7664,
+   "ask": 0.7665,
    "setups": [
     {
-     "runup_pct": 0.44473512099412194,
-     "strategy": "A: 15m Confirmation",
-     "conditions": {
-      "close_above_ema20": true,
-      "rsi_48_76": true,
-      "rel_vol_1.15": true,
-      "breaks_13_candle_high": false
-     },
-     "met": 3,
-     "total": 4,
-     "confirmed": false,
-     "rsi": 50.96435325769914,
-     "rel_volume": 1.1756887401633487,
-     "candle_t": 1798028100,
-     "close": 0.7679,
-     "swing_low": 0.7633,
-     "plan": {
-      "status": "WATCH",
-      "met": "3/4",
-      "reasons": [
-       "Not confirmed. Unmet: breaks_13_candle_high"
-      ]
-     }
-    },
-    {
-     "runup_pct": 0.44473512099412194,
-     "strategy": "B: 5m Momentum Breakout",
-     "conditions": {
-      "breaks_12_candle_high": false,
-      "rel_vol_1.25": true,
-      "rsi_50_78": true,
-      "15m_trend_up": true
-     },
-     "met": 3,
-     "total": 4,
-     "confirmed": false,
-     "rsi": 56.13554616816796,
-     "rel_volume": 2.247971032341527,
-     "candle_t": 1798028700,
-     "close": 0.7679,
-     "swing_low": 0.7633,
-     "plan": {
-      "status": "WATCH",
-      "met": "3/4",
-      "reasons": [
-       "Not confirmed. Unmet: breaks_12_candle_high"
-      ]
-     }
-    },
-    {
-     "runup_pct": 0.44473512099412194,
-     "strategy": "C: 5m Pullback Recovery",
-     "conditions": {
-      "15m_above_ema20": true,
-      "5m_ema9_above_ema20": false,
-      "reclaims_ema9": false,
-      "rsi_48_74_vol_1.0": true
-     },
-     "met": 2,
-     "total": 4,
-     "confirmed": false,
-     "rsi": 56.13554616816796,
-     "rel_volume": 2.247971032341527,
-     "candle_t": 1798028700,
-     "close": 0.7679,
-     "swing_low": 0.7633,
-     "plan": {
-      "status": "WATCH",
-      "met": "2/4",
-      "reasons": [
-       "Not confirmed. Unmet: 5m_ema9_above_ema20, reclaims_ema9"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "symbol": "DOGE",
-   "pair": "DOGE-USDC",
-   "bid": 0.04944,
-   "ask": 0.04947,
-   "setups": [
-    {
-     "runup_pct": 0.26347790839076346,
+     "runup_pct": 0.10458883514186113,
      "strategy": "A: 15m Confirmation",
      "conditions": {
       "close_above_ema20": false,
@@ -391,11 +268,11 @@
      "met": 0,
      "total": 4,
      "confirmed": false,
-     "rsi": 47.882127691473286,
-     "rel_volume": 0.10576030079014871,
-     "candle_t": 1798028100,
-     "close": 0.04947,
-     "swing_low": 0.04928,
+     "rsi": 45.17886020156318,
+     "rel_volume": 0.792020531368659,
+     "candle_t": 1798029900,
+     "close": 0.7657,
+     "swing_low": 0.7633,
      "plan": {
       "status": "WAIT",
       "met": "0/4",
@@ -405,7 +282,7 @@
      }
     },
     {
-     "runup_pct": 0.26347790839076346,
+     "runup_pct": 0.10457516339870132,
      "strategy": "B: 5m Momentum Breakout",
      "conditions": {
       "breaks_12_candle_high": false,
@@ -416,11 +293,11 @@
      "met": 0,
      "total": 4,
      "confirmed": false,
-     "rsi": 47.5734173888595,
-     "rel_volume": 0.13030375429266797,
-     "candle_t": 1798028700,
-     "close": 0.04947,
-     "swing_low": 0.04936,
+     "rsi": 45.540437145808404,
+     "rel_volume": 0.5052107852414455,
+     "candle_t": 1798030800,
+     "close": 0.7658,
+     "swing_low": 0.7653,
      "plan": {
       "status": "WAIT",
       "met": "0/4",
@@ -430,7 +307,7 @@
      }
     },
     {
-     "runup_pct": 0.26347790839076346,
+     "runup_pct": 0.10457516339870132,
      "strategy": "C: 5m Pullback Recovery",
      "conditions": {
       "15m_above_ema20": false,
@@ -441,11 +318,94 @@
      "met": 0,
      "total": 4,
      "confirmed": false,
-     "rsi": 47.5734173888595,
-     "rel_volume": 0.13030375429266797,
-     "candle_t": 1798028700,
-     "close": 0.04947,
-     "swing_low": 0.04936,
+     "rsi": 45.540437145808404,
+     "rel_volume": 0.5052107852414455,
+     "candle_t": 1798030800,
+     "close": 0.7658,
+     "swing_low": 0.7653,
+     "plan": {
+      "status": "WAIT",
+      "met": "0/4",
+      "reasons": [
+       "Not confirmed. Unmet: 15m_above_ema20, 5m_ema9_above_ema20, reclaims_ema9, rsi_48_74_vol_1.0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "symbol": "DOGE",
+   "pair": "DOGE-USDC",
+   "bid": 0.04941,
+   "ask": 0.04944,
+   "setups": [
+    {
+     "runup_pct": -0.1821125050586847,
+     "strategy": "A: 15m Confirmation",
+     "conditions": {
+      "close_above_ema20": false,
+      "rsi_48_76": false,
+      "rel_vol_1.15": false,
+      "breaks_13_candle_high": false
+     },
+     "met": 0,
+     "total": 4,
+     "confirmed": false,
+     "rsi": 42.82566247358448,
+     "rel_volume": 0.23195360527118705,
+     "candle_t": 1798029900,
+     "close": 0.04933,
+     "swing_low": 0.04928,
+     "plan": {
+      "status": "WAIT",
+      "met": "0/4",
+      "reasons": [
+       "Not confirmed. Unmet: close_above_ema20, rsi_48_76, rel_vol_1.15, breaks_13_candle_high"
+      ]
+     }
+    },
+    {
+     "runup_pct": -0.08093889113718333,
+     "strategy": "B: 5m Momentum Breakout",
+     "conditions": {
+      "breaks_12_candle_high": false,
+      "rel_vol_1.25": true,
+      "rsi_50_78": false,
+      "15m_trend_up": false
+     },
+     "met": 1,
+     "total": 4,
+     "confirmed": false,
+     "rsi": 42.72242122799591,
+     "rel_volume": 2.7040135304336097,
+     "candle_t": 1798030800,
+     "close": 0.04938,
+     "swing_low": 0.04932,
+     "plan": {
+      "status": "WAIT",
+      "met": "1/4",
+      "reasons": [
+       "Not confirmed. Unmet: breaks_12_candle_high, rsi_50_78, 15m_trend_up"
+      ]
+     }
+    },
+    {
+     "runup_pct": -0.08093889113718333,
+     "strategy": "C: 5m Pullback Recovery",
+     "conditions": {
+      "15m_above_ema20": false,
+      "5m_ema9_above_ema20": false,
+      "reclaims_ema9": false,
+      "rsi_48_74_vol_1.0": false
+     },
+     "met": 0,
+     "total": 4,
+     "confirmed": false,
+     "rsi": 42.72242122799591,
+     "rel_volume": 2.7040135304336097,
+     "candle_t": 1798030800,
+     "close": 0.04938,
+     "swing_low": 0.04932,
      "plan": {
       "status": "WAIT",
       "met": "0/4",
@@ -459,11 +419,11 @@
   {
    "symbol": "SUI",
    "pair": "SUI-USDC",
-   "bid": 0.5658,
-   "ask": 0.5662,
+   "bid": 0.5657,
+   "ask": 0.5659,
    "setups": [
     {
-     "runup_pct": 0.5677785663591228,
+     "runup_pct": 0.4621400639886364,
      "strategy": "A: 15m Confirmation",
      "conditions": {
       "close_above_ema20": true,
@@ -474,10 +434,10 @@
      "met": 2,
      "total": 4,
      "confirmed": false,
-     "rsi": 55.57990824221251,
-     "rel_volume": 0.3908770479569226,
-     "candle_t": 1798028100,
-     "close": 0.5668,
+     "rsi": 51.396547696253165,
+     "rel_volume": 0.21598159342960324,
+     "candle_t": 1798029900,
+     "close": 0.5652,
      "swing_low": 0.5624,
      "plan": {
       "status": "WATCH",
@@ -488,32 +448,32 @@
      }
     },
     {
-     "runup_pct": 0.5677785663591228,
+     "runup_pct": 0.5509152301403919,
      "strategy": "B: 5m Momentum Breakout",
      "conditions": {
-      "breaks_12_candle_high": true,
+      "breaks_12_candle_high": false,
       "rel_vol_1.25": false,
       "rsi_50_78": true,
       "15m_trend_up": true
      },
-     "met": 3,
+     "met": 2,
      "total": 4,
      "confirmed": false,
-     "rsi": 60.39427991677354,
-     "rel_volume": 0.17948128769497035,
-     "candle_t": 1798028700,
-     "close": 0.5668,
-     "swing_low": 0.5624,
+     "rsi": 51.68661928078811,
+     "rel_volume": 0.16107255662153175,
+     "candle_t": 1798030800,
+     "close": 0.5658,
+     "swing_low": 0.5648,
      "plan": {
       "status": "WATCH",
-      "met": "3/4",
+      "met": "2/4",
       "reasons": [
-       "Not confirmed. Unmet: rel_vol_1.25"
+       "Not confirmed. Unmet: breaks_12_candle_high, rel_vol_1.25"
       ]
      }
     },
     {
-     "runup_pct": 0.5677785663591228,
+     "runup_pct": 0.5509152301403919,
      "strategy": "C: 5m Pullback Recovery",
      "conditions": {
       "15m_above_ema20": true,
@@ -524,11 +484,11 @@
      "met": 2,
      "total": 4,
      "confirmed": false,
-     "rsi": 60.39427991677354,
-     "rel_volume": 0.17948128769497035,
-     "candle_t": 1798028700,
-     "close": 0.5668,
-     "swing_low": 0.5624,
+     "rsi": 51.68661928078811,
+     "rel_volume": 0.16107255662153175,
+     "candle_t": 1798030800,
+     "close": 0.5658,
+     "swing_low": 0.5648,
      "plan": {
       "status": "WATCH",
       "met": "2/4",
@@ -542,81 +502,81 @@
   {
    "symbol": "HBAR",
    "pair": "HBAR-USDC",
-   "bid": 0.0451,
-   "ask": 0.04512,
+   "bid": 0.04491,
+   "ask": 0.04493,
    "setups": [
     {
-     "runup_pct": 0.1996893720878523,
+     "runup_pct": -0.24439013552544075,
      "strategy": "A: 15m Confirmation",
      "conditions": {
       "close_above_ema20": false,
       "rsi_48_76": false,
-      "rel_vol_1.15": true,
+      "rel_vol_1.15": false,
       "breaks_13_candle_high": false
      },
-     "met": 1,
+     "met": 0,
      "total": 4,
      "confirmed": false,
-     "rsi": 43.22012685804271,
-     "rel_volume": 2.556238399622834,
-     "candle_t": 1798028100,
-     "close": 0.04516,
-     "swing_low": 0.04494,
+     "rsi": 34.736770576211356,
+     "rel_volume": 0.2698570537620884,
+     "candle_t": 1798029900,
+     "close": 0.0449,
+     "swing_low": 0.04489,
      "plan": {
       "status": "WAIT",
-      "met": "1/4",
+      "met": "0/4",
       "reasons": [
-       "Not confirmed. Unmet: close_above_ema20, rsi_48_76, breaks_13_candle_high"
+       "Not confirmed. Unmet: close_above_ema20, rsi_48_76, rel_vol_1.15, breaks_13_candle_high"
       ]
      }
     },
     {
-     "runup_pct": 0.1996893720878523,
+     "runup_pct": -0.13342228152102287,
      "strategy": "B: 5m Momentum Breakout",
      "conditions": {
-      "breaks_12_candle_high": true,
-      "rel_vol_1.25": true,
+      "breaks_12_candle_high": false,
+      "rel_vol_1.25": false,
       "rsi_50_78": false,
       "15m_trend_up": false
      },
-     "met": 2,
+     "met": 0,
      "total": 4,
      "confirmed": false,
-     "rsi": 48.61527972169079,
-     "rel_volume": 4.192001900778094,
-     "candle_t": 1798028700,
-     "close": 0.04516,
-     "swing_low": 0.04494,
+     "rsi": 32.7030841647789,
+     "rel_volume": 0.30299249566854797,
+     "candle_t": 1798030800,
+     "close": 0.04491,
+     "swing_low": 0.04489,
      "plan": {
-      "status": "WATCH",
-      "met": "2/4",
+      "status": "WAIT",
+      "met": "0/4",
       "reasons": [
-       "Not confirmed. Unmet: rsi_50_78, 15m_trend_up"
+       "Not confirmed. Unmet: breaks_12_candle_high, rel_vol_1.25, rsi_50_78, 15m_trend_up"
       ]
      }
     },
     {
-     "runup_pct": 0.1996893720878523,
+     "runup_pct": -0.13342228152102287,
      "strategy": "C: 5m Pullback Recovery",
      "conditions": {
       "15m_above_ema20": false,
       "5m_ema9_above_ema20": false,
       "reclaims_ema9": false,
-      "rsi_48_74_vol_1.0": true
+      "rsi_48_74_vol_1.0": false
      },
-     "met": 1,
+     "met": 0,
      "total": 4,
      "confirmed": false,
-     "rsi": 48.61527972169079,
-     "rel_volume": 4.192001900778094,
-     "candle_t": 1798028700,
-     "close": 0.04516,
-     "swing_low": 0.04494,
+     "rsi": 32.7030841647789,
+     "rel_volume": 0.30299249566854797,
+     "candle_t": 1798030800,
+     "close": 0.04491,
+     "swing_low": 0.04489,
      "plan": {
       "status": "WAIT",
-      "met": "1/4",
+      "met": "0/4",
       "reasons": [
-       "Not confirmed. Unmet: 15m_above_ema20, 5m_ema9_above_ema20, reclaims_ema9"
+       "Not confirmed. Unmet: 15m_above_ema20, 5m_ema9_above_ema20, reclaims_ema9, rsi_48_74_vol_1.0"
       ]
      }
     }
@@ -625,85 +585,61 @@
   {
    "symbol": "ZEC",
    "pair": "ZEC-USDC",
-   "bid": 722.02,
-   "ask": 722.21,
+   "bid": 733.42,
+   "ask": 733.59,
    "setups": [
     {
-     "runup_pct": 2.884588178705827,
+     "runup_pct": 1.9998879614587572,
      "strategy": "A: 15m Confirmation",
      "conditions": {
       "close_above_ema20": true,
       "rsi_48_76": true,
       "rel_vol_1.15": true,
-      "breaks_13_candle_high": true
+      "breaks_13_candle_high": false
      },
-     "met": 4,
+     "met": 3,
      "total": 4,
-     "confirmed": true,
-     "rsi": 62.92862416364019,
-     "rel_volume": 2.898290842227193,
-     "candle_t": 1798028100,
-     "close": 727.25,
+     "confirmed": false,
+     "rsi": 62.68513610294024,
+     "rel_volume": 1.548053301407968,
+     "candle_t": 1798029900,
+     "close": 728.32,
      "swing_low": 704.15,
      "plan": {
-      "entry": 722.21,
-      "max_entry": 732.704375,
-      "stop": 704.15,
-      "target": 767.3600000000002,
-      "spread_pct": 0.026311598568102668,
-      "risk_pct": 2.5006577034380664,
-      "gross_rr": 2.5,
-      "net_rr": 1.6516842243037095,
-      "position": 50,
-      "loss_if_stop_net": -1.650328851719033,
-      "profit_if_target_net": 2.725822129297583,
-      "bid": 722.02,
-      "ask": 722.21,
-      "quote_time": 1798029229.715669,
-      "reasons": [],
-      "status": "CONFIRMED"
+      "status": "WATCH",
+      "met": "3/4",
+      "reasons": [
+       "Not confirmed. Unmet: breaks_13_candle_high"
+      ]
      }
     },
     {
-     "runup_pct": 2.884588178705827,
+     "runup_pct": 2.5092312856663135,
      "strategy": "B: 5m Momentum Breakout",
      "conditions": {
-      "breaks_12_candle_high": true,
-      "rel_vol_1.25": true,
+      "breaks_12_candle_high": false,
+      "rel_vol_1.25": false,
       "rsi_50_78": true,
       "15m_trend_up": true
      },
-     "met": 4,
+     "met": 2,
      "total": 4,
-     "confirmed": true,
-     "rsi": 76.73010776423459,
-     "rel_volume": 3.9861916649793465,
-     "candle_t": 1798028700,
-     "close": 727.25,
-     "swing_low": 710.93,
+     "confirmed": false,
+     "rsi": 72.51946588165141,
+     "rel_volume": 0.525837191496903,
+     "candle_t": 1798030800,
+     "close": 732.9,
+     "swing_low": 714.56,
      "plan": {
-      "entry": 722.21,
-      "max_entry": 732.704375,
-      "stop": 710.93,
-      "target": 750.4100000000002,
-      "spread_pct": 0.026311598568102668,
-      "risk_pct": 1.5618725855360747,
-      "gross_rr": 2.5,
-      "net_rr": 1.314499978895143,
-      "position": 50,
-      "loss_if_stop_net": -1.1809362927680374,
-      "profit_if_target_net": 1.5523407319200937,
-      "bid": 722.02,
-      "ask": 722.21,
-      "quote_time": 1798029229.715669,
+      "status": "WATCH",
+      "met": "2/4",
       "reasons": [
-       "Likely late: RSI 77 is above 68, so the price may already be stretched"
-      ],
-      "status": "BLOCKED"
+       "Not confirmed. Unmet: breaks_12_candle_high, rel_vol_1.25"
+      ]
      }
     },
     {
-     "runup_pct": 2.884588178705827,
+     "runup_pct": 2.5092312856663135,
      "strategy": "C: 5m Pullback Recovery",
      "conditions": {
       "15m_above_ema20": true,
@@ -714,11 +650,11 @@
      "met": 2,
      "total": 4,
      "confirmed": false,
-     "rsi": 76.73010776423459,
-     "rel_volume": 3.9861916649793465,
-     "candle_t": 1798028700,
-     "close": 727.25,
-     "swing_low": 710.93,
+     "rsi": 72.51946588165141,
+     "rel_volume": 0.525837191496903,
+     "candle_t": 1798030800,
+     "close": 732.9,
+     "swing_low": 714.56,
      "plan": {
       "status": "WATCH",
       "met": "2/4",
@@ -732,108 +668,11 @@
   {
    "symbol": "BNB",
    "pair": "BNB-USDC",
-   "bid": 452.04,
-   "ask": 452.16,
+   "bid": 451.97,
+   "ask": 452.06,
    "setups": [
     {
-     "runup_pct": 0.7544566354349858,
-     "strategy": "A: 15m Confirmation",
-     "conditions": {
-      "close_above_ema20": true,
-      "rsi_48_76": true,
-      "rel_vol_1.15": false,
-      "breaks_13_candle_high": true
-     },
-     "met": 3,
-     "total": 4,
-     "confirmed": false,
-     "rsi": 60.40929433875716,
-     "rel_volume": 0.9834880606916536,
-     "candle_t": 1798028100,
-     "close": 452.72,
-     "swing_low": 448.92,
-     "plan": {
-      "status": "WATCH",
-      "met": "3/4",
-      "reasons": [
-       "Not confirmed. Unmet: rel_vol_1.15"
-      ]
-     }
-    },
-    {
-     "runup_pct": 0.7544566354349858,
-     "strategy": "B: 5m Momentum Breakout",
-     "conditions": {
-      "breaks_12_candle_high": true,
-      "rel_vol_1.25": true,
-      "rsi_50_78": true,
-      "15m_trend_up": true
-     },
-     "met": 4,
-     "total": 4,
-     "confirmed": true,
-     "rsi": 70.76272448438002,
-     "rel_volume": 1.4295224239383035,
-     "candle_t": 1798028700,
-     "close": 452.72,
-     "swing_low": 450.03,
-     "plan": {
-      "entry": 452.16,
-      "max_entry": 456.1154000000001,
-      "stop": 447.63840000000005,
-      "target": 463.464,
-      "spread_pct": 0.02654280026542901,
-      "risk_pct": 1.0,
-      "gross_rr": 2.5,
-      "net_rr": 0.9444444444444444,
-      "position": 50,
-      "loss_if_stop_net": -0.9,
-      "profit_if_target_net": 0.85,
-      "bid": 452.04,
-      "ask": 452.16,
-      "quote_time": 1798029231.234087,
-      "reasons": [
-       "Net reward/risk 0.94 below 1.25 after 0.8% costs",
-       "Likely late: RSI 71 is above 68, so the price may already be stretched"
-      ],
-      "status": "BLOCKED"
-     }
-    },
-    {
-     "runup_pct": 0.7544566354349858,
-     "strategy": "C: 5m Pullback Recovery",
-     "conditions": {
-      "15m_above_ema20": true,
-      "5m_ema9_above_ema20": true,
-      "reclaims_ema9": false,
-      "rsi_48_74_vol_1.0": true
-     },
-     "met": 3,
-     "total": 4,
-     "confirmed": false,
-     "rsi": 70.76272448438002,
-     "rel_volume": 1.4295224239383035,
-     "candle_t": 1798028700,
-     "close": 452.72,
-     "swing_low": 450.03,
-     "plan": {
-      "status": "WATCH",
-      "met": "3/4",
-      "reasons": [
-       "Not confirmed. Unmet: reclaims_ema9"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "symbol": "HYPE",
-   "pair": "HYPE-USDC",
-   "bid": 66.52,
-   "ask": 66.53,
-   "setups": [
-    {
-     "runup_pct": 0.527585167319855,
+     "runup_pct": 0.19304162598738905,
      "strategy": "A: 15m Confirmation",
      "conditions": {
       "close_above_ema20": true,
@@ -844,11 +683,11 @@
      "met": 2,
      "total": 4,
      "confirmed": false,
-     "rsi": 53.84550513792319,
-     "rel_volume": 0.6082132995096298,
-     "candle_t": 1798028100,
-     "close": 66.69,
-     "swing_low": 66.11,
+     "rsi": 53.765340421297765,
+     "rel_volume": 0.27084625929924894,
+     "candle_t": 1798029900,
+     "close": 451.55,
+     "swing_low": 448.92,
      "plan": {
       "status": "WATCH",
       "met": "2/4",
@@ -858,7 +697,7 @@
      }
     },
     {
-     "runup_pct": 0.527585167319855,
+     "runup_pct": 0.22615906520919715,
      "strategy": "B: 5m Momentum Breakout",
      "conditions": {
       "breaks_12_candle_high": false,
@@ -869,11 +708,11 @@
      "met": 2,
      "total": 4,
      "confirmed": false,
-     "rsi": 55.61201970344302,
-     "rel_volume": 0.5376222741798657,
-     "candle_t": 1798028700,
-     "close": 66.69,
-     "swing_low": 66.16,
+     "rsi": 58.41148663254111,
+     "rel_volume": 0.9145286963681294,
+     "candle_t": 1798030800,
+     "close": 452.03,
+     "swing_low": 451.45,
      "plan": {
       "status": "WATCH",
       "met": "2/4",
@@ -883,27 +722,110 @@
      }
     },
     {
-     "runup_pct": 0.527585167319855,
+     "runup_pct": 0.22615906520919715,
      "strategy": "C: 5m Pullback Recovery",
      "conditions": {
       "15m_above_ema20": true,
       "5m_ema9_above_ema20": true,
+      "reclaims_ema9": true,
+      "rsi_48_74_vol_1.0": false
+     },
+     "met": 3,
+     "total": 4,
+     "confirmed": false,
+     "rsi": 58.41148663254111,
+     "rel_volume": 0.9145286963681294,
+     "candle_t": 1798030800,
+     "close": 452.03,
+     "swing_low": 451.45,
+     "plan": {
+      "status": "WATCH",
+      "met": "3/4",
+      "reasons": [
+       "Not confirmed. Unmet: rsi_48_74_vol_1.0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "symbol": "HYPE",
+   "pair": "HYPE-USDC",
+   "bid": 66.38,
+   "ask": 66.4,
+   "setups": [
+    {
+     "runup_pct": -0.10543756589849185,
+     "strategy": "A: 15m Confirmation",
+     "conditions": {
+      "close_above_ema20": false,
+      "rsi_48_76": false,
+      "rel_vol_1.15": false,
+      "breaks_13_candle_high": false
+     },
+     "met": 0,
+     "total": 4,
+     "confirmed": false,
+     "rsi": 45.53403391145202,
+     "rel_volume": 0.5045087700274515,
+     "candle_t": 1798029900,
+     "close": 66.32,
+     "swing_low": 66.11,
+     "plan": {
+      "status": "WAIT",
+      "met": "0/4",
+      "reasons": [
+       "Not confirmed. Unmet: close_above_ema20, rsi_48_76, rel_vol_1.15, breaks_13_candle_high"
+      ]
+     }
+    },
+    {
+     "runup_pct": 0.07538067239558632,
+     "strategy": "B: 5m Momentum Breakout",
+     "conditions": {
+      "breaks_12_candle_high": false,
+      "rel_vol_1.25": false,
+      "rsi_50_78": false,
+      "15m_trend_up": false
+     },
+     "met": 0,
+     "total": 4,
+     "confirmed": false,
+     "rsi": 44.205372988634714,
+     "rel_volume": 0.22737184053270174,
+     "candle_t": 1798030800,
+     "close": 66.38,
+     "swing_low": 66.25,
+     "plan": {
+      "status": "WAIT",
+      "met": "0/4",
+      "reasons": [
+       "Not confirmed. Unmet: breaks_12_candle_high, rel_vol_1.25, rsi_50_78, 15m_trend_up"
+      ]
+     }
+    },
+    {
+     "runup_pct": 0.07538067239558632,
+     "strategy": "C: 5m Pullback Recovery",
+     "conditions": {
+      "15m_above_ema20": false,
+      "5m_ema9_above_ema20": false,
       "reclaims_ema9": false,
       "rsi_48_74_vol_1.0": false
      },
-     "met": 2,
+     "met": 0,
      "total": 4,
      "confirmed": false,
-     "rsi": 55.61201970344302,
-     "rel_volume": 0.5376222741798657,
-     "candle_t": 1798028700,
-     "close": 66.69,
-     "swing_low": 66.16,
+     "rsi": 44.205372988634714,
+     "rel_volume": 0.22737184053270174,
+     "candle_t": 1798030800,
+     "close": 66.38,
+     "swing_low": 66.25,
      "plan": {
-      "status": "WATCH",
-      "met": "2/4",
+      "status": "WAIT",
+      "met": "0/4",
       "reasons": [
-       "Not confirmed. Unmet: reclaims_ema9, rsi_48_74_vol_1.0"
+       "Not confirmed. Unmet: 15m_above_ema20, 5m_ema9_above_ema20, reclaims_ema9, rsi_48_74_vol_1.0"
       ]
      }
     }
@@ -912,81 +834,81 @@
   {
    "symbol": "LTC",
    "pair": "LTC-USDC",
-   "bid": 41.893,
-   "ask": 41.895,
+   "bid": 41.866,
+   "ask": 41.886,
    "setups": [
     {
-     "runup_pct": 0.21973822489729233,
+     "runup_pct": -0.04542411781582878,
      "strategy": "A: 15m Confirmation",
      "conditions": {
-      "close_above_ema20": true,
-      "rsi_48_76": true,
-      "rel_vol_1.15": true,
+      "close_above_ema20": false,
+      "rsi_48_76": false,
+      "rel_vol_1.15": false,
       "breaks_13_candle_high": false
      },
-     "met": 3,
+     "met": 0,
      "total": 4,
      "confirmed": false,
-     "rsi": 54.63966237572522,
-     "rel_volume": 1.224550541510278,
-     "candle_t": 1798028100,
-     "close": 41.96,
+     "rsi": 47.38427981579127,
+     "rel_volume": 0.7955559607021347,
+     "candle_t": 1798029900,
+     "close": 41.809,
      "swing_low": 41.732,
      "plan": {
-      "status": "WATCH",
-      "met": "3/4",
+      "status": "WAIT",
+      "met": "0/4",
       "reasons": [
-       "Not confirmed. Unmet: breaks_13_candle_high"
+       "Not confirmed. Unmet: close_above_ema20, rsi_48_76, rel_vol_1.15, breaks_13_candle_high"
       ]
      }
     },
     {
-     "runup_pct": 0.21973822489729233,
+     "runup_pct": 0.06941120153183267,
      "strategy": "B: 5m Momentum Breakout",
      "conditions": {
       "breaks_12_candle_high": false,
-      "rel_vol_1.25": true,
-      "rsi_50_78": true,
-      "15m_trend_up": true
+      "rel_vol_1.25": false,
+      "rsi_50_78": false,
+      "15m_trend_up": false
      },
-     "met": 3,
+     "met": 0,
      "total": 4,
      "confirmed": false,
-     "rsi": 54.07755054405444,
-     "rel_volume": 2.320754777006907,
-     "candle_t": 1798028700,
-     "close": 41.96,
-     "swing_low": 41.732,
+     "rsi": 44.334660099699015,
+     "rel_volume": 0.9837033568520087,
+     "candle_t": 1798030800,
+     "close": 41.809,
+     "swing_low": 41.776,
      "plan": {
-      "status": "WATCH",
-      "met": "3/4",
+      "status": "WAIT",
+      "met": "0/4",
       "reasons": [
-       "Not confirmed. Unmet: breaks_12_candle_high"
+       "Not confirmed. Unmet: breaks_12_candle_high, rel_vol_1.25, rsi_50_78, 15m_trend_up"
       ]
      }
     },
     {
-     "runup_pct": 0.21973822489729233,
+     "runup_pct": 0.06941120153183267,
      "strategy": "C: 5m Pullback Recovery",
      "conditions": {
-      "15m_above_ema20": true,
+      "15m_above_ema20": false,
       "5m_ema9_above_ema20": false,
       "reclaims_ema9": false,
-      "rsi_48_74_vol_1.0": true
+      "rsi_48_74_vol_1.0": false
      },
-     "met": 2,
+     "met": 0,
      "total": 4,
      "confirmed": false,
-     "rsi": 54.07755054405444,
-     "rel_volume": 2.320754777006907,
-     "candle_t": 1798028700,
-     "close": 41.96,
-     "swing_low": 41.732,
+     "rsi": 44.334660099699015,
+     "rel_volume": 0.9837033568520087,
+     "candle_t": 1798030800,
+     "close": 41.809,
+     "swing_low": 41.776,
      "plan": {
-      "status": "WATCH",
-      "met": "2/4",
+      "status": "WAIT",
+      "met": "0/4",
       "reasons": [
-       "Not confirmed. Unmet: 5m_ema9_above_ema20, reclaims_ema9"
+       "Not confirmed. Unmet: 15m_above_ema20, 5m_ema9_above_ema20, reclaims_ema9, rsi_48_74_vol_1.0"
       ]
      }
     }
@@ -995,8 +917,8 @@
   {
    "symbol": "PEPE",
    "pair": "PEPE-USDC",
-   "bid": 3.88e-06,
-   "ask": 3.89e-06,
+   "bid": 3.89e-06,
+   "ask": 3.9e-06,
    "setups": [
     {
      "runup_pct": 0.5167958656330685,
@@ -1005,26 +927,26 @@
       "close_above_ema20": true,
       "rsi_48_76": true,
       "rel_vol_1.15": false,
-      "breaks_13_candle_high": true
+      "breaks_13_candle_high": false
      },
-     "met": 3,
+     "met": 2,
      "total": 4,
      "confirmed": false,
-     "rsi": 57.15124045954121,
-     "rel_volume": 0.22174770663722604,
-     "candle_t": 1798028100,
+     "rsi": 55.94863996629023,
+     "rel_volume": 0.37043408403954525,
+     "candle_t": 1798029900,
      "close": 3.89e-06,
      "swing_low": 3.85e-06,
      "plan": {
       "status": "WATCH",
-      "met": "3/4",
+      "met": "2/4",
       "reasons": [
-       "Not confirmed. Unmet: rel_vol_1.15"
+       "Not confirmed. Unmet: rel_vol_1.15, breaks_13_candle_high"
       ]
      }
     },
     {
-     "runup_pct": 0.2577319587628857,
+     "runup_pct": 0.25839793281654533,
      "strategy": "B: 5m Momentum Breakout",
      "conditions": {
       "breaks_12_candle_high": false,
@@ -1035,11 +957,11 @@
      "met": 2,
      "total": 4,
      "confirmed": false,
-     "rsi": 59.74189400647701,
-     "rel_volume": 0.6307125298540521,
-     "candle_t": 1798028700,
-     "close": 3.89e-06,
-     "swing_low": 3.86e-06,
+     "rsi": 50.72813531276739,
+     "rel_volume": 0.461627626760666,
+     "candle_t": 1798030800,
+     "close": 3.88e-06,
+     "swing_low": 3.87e-06,
      "plan": {
       "status": "WATCH",
       "met": "2/4",
@@ -1049,7 +971,7 @@
      }
     },
     {
-     "runup_pct": 0.2577319587628857,
+     "runup_pct": 0.25839793281654533,
      "strategy": "C: 5m Pullback Recovery",
      "conditions": {
       "15m_above_ema20": true,
@@ -1060,11 +982,11 @@
      "met": 2,
      "total": 4,
      "confirmed": false,
-     "rsi": 59.74189400647701,
-     "rel_volume": 0.6307125298540521,
-     "candle_t": 1798028700,
-     "close": 3.89e-06,
-     "swing_low": 3.86e-06,
+     "rsi": 50.72813531276739,
+     "rel_volume": 0.461627626760666,
+     "candle_t": 1798030800,
+     "close": 3.88e-06,
+     "swing_low": 3.87e-06,
      "plan": {
       "status": "WATCH",
       "met": "2/4",
